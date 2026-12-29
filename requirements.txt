@@ -1,7 +1,0 @@
-fastapi
-faster-whisper
-httpx
-google-genai
-piper-tts
-python-dotenv
-uvicorn[standard]
